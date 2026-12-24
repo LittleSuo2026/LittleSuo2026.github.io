@@ -96,3 +96,6 @@ html{scroll-padding-top:68px}
 }
 @media(max-width:345px){.wrap{width:calc(100% - 22px)}.brand{gap:6px}.navlinks{gap:8px}.navlinks a{font-size:11px}.footer-panel img{width:75px;height:75px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Preserve responsive editorial card proportions despite intrinsic image dimensions. */
+.post-cover{height:auto}
