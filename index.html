@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#09246c">
 <title>求索 · Xiaosuo | 探索档案</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 <link rel="preload" href="/journal-hero.webp" as="image">
 </head>
 <body>
@@ -20,7 +20,7 @@
 <header class="site-header">
 <nav class="wrap nav" aria-label="主菜单">
 <a class="brand" href="/"><img src="/avatar.webp" width="44" height="44" alt=""><span><span class="brand-name">求索</span><span class="brand-en">XIAOSUO / ATLAS</span></span></a>
-<div class="navlinks"><a href="#projects">作品</a><a href="#notes">笔记</a><a href="#about">关于</a><a class="external" href="https://github.com/LittleSuo2026">GitHub <span aria-hidden="true">↗</span></a></div>
+<div class="navlinks"><a href="#projects">作品</a><a href="#notes">笔记</a><a href="#visual">视觉</a><a href="#about">关于</a><a class="external" href="https://github.com/LittleSuo2026">GitHub <span aria-hidden="true">↗</span></a></div>
 </nav>
 </header>
 <main id="main" class="wrap">
@@ -36,41 +36,28 @@
 </div>
 <div class="hero-label"><span>FIG. 01</span><span>观察舱 / OBSERVATORY</span></div>
 </section>
-<div class="route" aria-label="站点探索索引">
-<a href="#projects"><span class="route-number">01</span><span><strong>造物台</strong><small>WORKSHOP</small></span><span aria-hidden="true">↘</span></a>
-<a href="#notes"><span class="route-number">02</span><span><strong>探索札记</strong><small>LOGBOOK</small></span><span aria-hidden="true">↘</span></a>
-<a href="#visual"><span class="route-number">03</span><span><strong>视觉档案</strong><small>VISUAL ATLAS</small></span><span aria-hidden="true">↘</span></a>
-</div>
-<section id="projects" class="section" aria-labelledby="works-title">
-<div class="section-heading"><div><div class="kicker">01 / WORKSHOP</div><h2 id="works-title">造物台<span class="section-dot">.</span></h2></div><p class="section-summary">能使用、能检验、能带走。<br>把想法变成真正有用的工具。</p></div>
+<section id="projects" class="section projects-section" aria-labelledby="works-title">
+<div class="section-heading projects-heading"><h2 id="works-title">开源项目</h2><a href="https://github.com/LittleSuo2026?tab=repositories">全部仓库 <span aria-hidden="true">↗</span></a></div>
 <div class="projects">
-<article class="project project-check" id="suocheck">
-<div class="project-visual code-visual" aria-label="一致性检查的示意：检查通过或需复核的规则">
-<span class="instrument-label"><span class="signal"></span> CONSISTENCY / EXAMPLE</span>
-<div class="code-card"><div class="code-top"><span><i></i><i></i><i></i></span><span>terminal</span></div><div class="code-body"><code><b>$</b> suocheck --staged</code><span class="code-result"><b aria-hidden="true">✓</b> 0 mismatch(es)</span><span class="code-result warn"><b aria-hidden="true">↳</b> 1 review item(s)</span><span class="code-caption">Illustration / 示例</span></div></div>
-<span class="instrument-bottom">CLI · PYTHON · SHA-256</span>
-</div>
-<div class="project-body"><div class="project-meta"><span class="release"><span class="signal"></span> 已发布 · v0.3.0</span><span>MIT / OPEN SOURCE</span></div>
-<h3>SuoCheck<span class="project-mark" aria-hidden="true">↗</span></h3><p class="project-tagline">给项目加一道轻量的验证关卡。</p>
-<p>检查代码与文档、版本和配置之间的明确约束；把需要复核的变化与已确认的错误分开。也能生成、核验、对比 SHA-256 文件清单。</p>
-<ul class="chips"><li>离线 CLI</li><li>项目一致性</li><li>文件完整性</li></ul>
-<div class="project-links"><a class="button blue" href="https://github.com/LittleSuo2026/SuoCheck">查看仓库 <span aria-hidden="true">↗</span></a><a href="#note-verification">阅读设计笔记 <span aria-hidden="true">↓</span></a></div>
-</div>
+<article class="project" id="suocheck">
+  <div class="project-head">
+    <h3><a href="https://github.com/LittleSuo2026/SuoCheck">SuoCheck</a></h3>
+    <span class="project-version">v0.3.0</span>
+  </div>
+  <p class="project-description">检查代码、文档与配置是否一致，识别版本漂移，并验证文件清单。</p>
+  <p class="project-detail"><span>Python</span><span>MIT</span><span>命令行工具</span></p>
+  <div class="project-links"><a href="https://github.com/LittleSuo2026/SuoCheck">GitHub <span aria-hidden="true">↗</span></a><a href="#note-verification">设计笔记 <span aria-hidden="true">→</span></a></div>
 </article>
-<article class="project project-gallery" id="suogallery">
-<div class="project-visual gallery-visual" aria-label="由已公开插画组成的视觉资产对照示意">
-<span class="instrument-label"><span class="signal"></span> VISUAL REVIEW / EXAMPLE</span>
-<div class="gallery-sample"><figure><img src="/cover-journal.webp" width="1120" height="630" alt="小索在观察窗旁阅读笔记。" loading="lazy"><figcaption>01 · Journal</figcaption></figure><figure><img src="/cover-fieldwork.webp" width="1120" height="630" alt="小索在工作台查看技术资料。" loading="lazy"><figcaption>02 · Fieldwork</figcaption></figure></div><span class="instrument-bottom">COMPARE · ORGANIZE · EXPORT</span>
-</div>
-<div class="project-body"><div class="project-meta"><span class="release"><span class="signal"></span> 已发布 · v0.2.2</span><span>MIT / OPEN SOURCE</span></div>
-<h3>SuoGallery<span class="project-mark" aria-hidden="true">↗</span></h3><p class="project-tagline">让视觉资产从散落变成可管理的档案。</p>
-<p>在浏览器内整理图片、记录评审状态、对比两个版本，导出联系表或完整备份。轻量、本地优先，不依赖账户或后端服务。</p>
-<ul class="chips"><li>Web 应用</li><li>视觉评审</li><li>可携带备份</li></ul>
-<div class="project-links"><a class="button blue" href="https://littlesuo2026.github.io/SuoGallery/">打开 SuoGallery <span aria-hidden="true">↗</span></a><a href="https://github.com/LittleSuo2026/SuoGallery">查看仓库 <span aria-hidden="true">↗</span></a></div>
-</div>
+<article class="project" id="suogallery">
+  <div class="project-head">
+    <h3><a href="https://littlesuo2026.github.io/SuoGallery/">SuoGallery</a></h3>
+    <span class="project-version">v0.2.2</span>
+  </div>
+  <p class="project-description">在浏览器里整理、对比与评审图片，支持去重和完整 ZIP 备份，无需上传。</p>
+  <p class="project-detail"><span>JavaScript</span><span>MIT</span><span>本地优先</span></p>
+  <div class="project-links"><a class="project-launch" href="https://littlesuo2026.github.io/SuoGallery/">打开工具 <span aria-hidden="true">↗</span></a><a href="https://github.com/LittleSuo2026/SuoGallery">GitHub <span aria-hidden="true">↗</span></a></div>
 </article>
 </div>
-<aside class="field-strip"><span class="mini-label">FIELD LINK / 01–02</span><p>整理作品与验证作品，是同一条工作链的两端。一个工具管理视觉资料，另一个工具核对交付物与项目约束。</p><a href="#note-assets">阅读这条工作链 <span aria-hidden="true">↓</span></a></aside>
 </section>
 <section id="notes" class="section" aria-labelledby="notes-title">
 <div class="section-heading"><div><div class="kicker">02 / LOGBOOK</div><h2 id="notes-title">探索札记<span class="section-dot">.</span></h2></div><p class="section-summary">不是待办清单，而是公开记录的思考。<br>每篇笔记从实际问题或方法出发。</p></div>
